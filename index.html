@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -5,161 +6,635 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
 <title>BrandMark Studio</title>
+
 <style>
-:root{--bg:#0b1220;--panel:#121d2e;--panel2:#19263a;--line:#29384f;--text:#f4f7fb;--muted:#9eacc0;--accent:#65d6b3;--accent2:#3fb895}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(140deg,#0b1220,#101b2d 55%,#0c1727);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
-header{padding:22px max(18px,calc((100% - 1100px)/2));border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#70e0c0,#2e9d91);display:grid;place-items:center;color:#071a1b;font-weight:900;font-size:22px}.brand h1{font-size:19px;margin:0}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
-.pill{border:1px solid #315c59;color:#9debd5;border-radius:30px;padding:7px 11px;font-size:12px}
-main{max-width:1100px;margin:26px auto;padding:0 18px 50px}.intro{margin-bottom:20px}.intro h2{font-size:25px;margin:0 0 6px}.intro p{color:var(--muted);margin:0;font-size:14px}
-.layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(290px,.85fr);gap:18px}.panel{background:rgba(18,29,46,.94);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 35px #0002}.panel h3{margin:0 0 14px;font-size:16px}
-.uploads{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.upload{border:1px dashed #49617c;background:#111c2c;border-radius:13px;padding:14px;text-align:center;min-height:105px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}.upload:hover{border-color:var(--accent)}.upload strong{font-size:13px}.upload small{color:var(--muted);font-size:11px}.upload input{display:none}
-.preview{background:#05090f;border-radius:13px;overflow:hidden;position:relative;min-height:220px;display:grid;place-items:center;aspect-ratio:16/9}.preview video{display:block;width:100%;height:100%;object-fit:contain}.preview .empty{color:#8090a7;text-align:center;padding:20px}.overlay{position:absolute;left:75%;top:8%;width:14%;height:auto;max-width:45%;max-height:45%;object-fit:contain;cursor:move;touch-action:none;user-select:none;filter:drop-shadow(0 1px 3px #0009);display:none}
+:root{
+--bg:#0b1220;
+--panel:#121d2e;
+--panel2:#19263a;
+--line:#29384f;
+--text:#f4f7fb;
+--muted:#9eacc0;
+--accent:#65d6b3;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+background:linear-gradient(140deg,#0b1220,#101b2d 55%,#0c1727);
+color:var(--text);
+font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;
+}
+header{
+padding:22px max(18px,calc((100% - 1100px)/2));
+border-bottom:1px solid var(--line);
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{
+width:42px;height:42px;border-radius:13px;
+background:linear-gradient(135deg,#70e0c0,#2e9d91);
+display:grid;place-items:center;color:#071a1b;
+font-weight:900;font-size:22px;
+}
+.brand h1{font-size:19px;margin:0}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.pill{
+border:1px solid #315c59;color:#9debd5;
+border-radius:30px;padding:7px 11px;font-size:12px;
+}
+main{max-width:1100px;margin:26px auto;padding:0 18px 50px}
+.intro{margin-bottom:20px}
+.intro h2{font-size:25px;margin:0 0 6px}
+.intro p{color:var(--muted);margin:0;font-size:14px}
+.layout{
+display:grid;
+grid-template-columns:minmax(0,1.45fr) minmax(290px,.85fr);
+gap:18px;
+}
+.panel{
+background:rgba(18,29,46,.94);
+border:1px solid var(--line);
+border-radius:18px;padding:18px;
+box-shadow:0 12px 35px #0002;
+}
+.panel h3{margin:0 0 14px;font-size:16px}
+.uploads{
+display:grid;grid-template-columns:1fr 1fr;
+gap:10px;margin-bottom:14px;
+}
+.upload{
+border:1px dashed #49617c;background:#111c2c;
+border-radius:13px;padding:14px;text-align:center;
+min-height:105px;display:flex;flex-direction:column;
+align-items:center;justify-content:center;gap:5px;
+cursor:pointer;
+}
+.upload:hover{border-color:var(--accent)}
+.upload strong{font-size:13px}
+.upload small{color:var(--muted);font-size:11px}
+.upload input{display:none}
+.preview{
+background:#05090f;border-radius:13px;overflow:hidden;
+position:relative;min-height:220px;
+display:grid;place-items:center;aspect-ratio:16/9;
+}
+.preview video{
+display:block;width:100%;height:100%;object-fit:contain;
+}
+.preview .empty{color:#8090a7;text-align:center;padding:20px}
+.overlay{
+position:absolute;left:75%;top:8%;width:14%;
+height:auto;max-width:45%;max-height:45%;
+object-fit:contain;cursor:move;touch-action:none;
+user-select:none;filter:drop-shadow(0 1px 3px #0009);
+display:none;
+}
 .hint{font-size:11px;color:var(--muted);margin:9px 2px 0}
-.controls{display:grid;gap:15px}.control label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}.control output{color:var(--accent);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:var(--accent)}
-select,.textbtn{background:#111c2c;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;width:100%;font:inherit}
-.actions{display:grid;gap:9px;margin-top:17px}.btn{border:0;border-radius:11px;padding:12px 15px;font-weight:750;font-size:14px;cursor:pointer}.primary{background:linear-gradient(135deg,#75e2c1,#3db99a);color:#062019}.secondary{background:#23334a;color:#e7eef8;border:1px solid #3a4c65}.btn:disabled{opacity:.45;cursor:not-allowed}
-.status{font-size:12px;color:var(--muted);line-height:1.5;min-height:18px;margin-top:10px}.progress{height:7px;background:#26354a;border-radius:9px;overflow:hidden;margin-top:8px;display:none}.bar{height:100%;width:0;background:var(--accent);transition:width .2s}
-.note{margin-top:18px;color:var(--muted);font-size:12px;line-height:1.65}.note b{color:#dbe6f4}
+.controls{display:grid;gap:15px}
+.control label{
+display:flex;justify-content:space-between;
+font-size:13px;margin-bottom:7px;
+}
+.control output{color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+select{
+background:#111c2c;color:var(--text);
+border:1px solid var(--line);border-radius:9px;
+padding:10px;width:100%;font:inherit;
+}
+.actions{display:grid;gap:9px;margin-top:17px}
+.btn{
+border:0;border-radius:11px;padding:12px 15px;
+font-weight:750;font-size:14px;cursor:pointer;
+}
+.primary{
+background:linear-gradient(135deg,#75e2c1,#3db99a);
+color:#062019;
+}
+.secondary{
+background:#23334a;color:#e7eef8;
+border:1px solid #3a4c65;
+}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.status{
+font-size:12px;color:var(--muted);
+line-height:1.5;min-height:18px;margin-top:10px;
+}
+.progress{
+height:7px;background:#26354a;border-radius:9px;
+overflow:hidden;margin-top:8px;display:none;
+}
+.bar{
+height:100%;width:0;background:var(--accent);
+transition:width .2s;
+}
+.note{
+margin-top:18px;color:var(--muted);
+font-size:12px;line-height:1.65;
+}
+.note b{color:#dbe6f4}
 footer{text-align:center;color:#73839b;font-size:11px;padding:18px}
-@media(max-width:780px){.layout{grid-template-columns:1fr}.intro h2{font-size:21px}header{padding:16px 18px}.panel{padding:15px}}
-@media(max-width:420px){.uploads{grid-template-columns:1fr 1fr}.upload{padding:10px 5px}.pill{font-size:10px}}
+@media(max-width:780px){
+.layout{grid-template-columns:1fr}
+.intro h2{font-size:21px}
+header{padding:16px 18px}
+.panel{padding:15px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="brand"><div class="mark">B</div><div><h1>BrandMark Studio</h1><p>Simple video branding workspace</p></div></div>
- <span class="pill">প্রথম সংস্করণ · Free</span>
+<div class="brand">
+<div class="mark">B</div>
+<div>
+<h1>BrandMark Studio</h1>
+<p>Simple video branding workspace</p>
+</div>
+</div>
+<span class="pill">Free Edition</span>
 </header>
+
 <main>
- <section class="intro"><h2>তোমার ভিডিও, তোমার ব্র্যান্ড</h2><p>ভিডিও আপলোড করো, লোগো যেখানে ইচ্ছা বসাও, তারপর ব্র্যান্ডেড ভিডিও তৈরি করো।</p></section>
- <div class="layout">
-  <section class="panel">
-   <h3>ভিডিও প্রিভিউ</h3>
-   <div class="uploads">
-    <label class="upload"><span>🎬</span><strong>ভিডিও আপলোড</strong><small id="videoName">MP4 / MOV / WebM</small><input id="videoInput" type="file" accept="video/*"></label>
-    <label class="upload"><span>🖼️</span><strong>লোগো আপলোড / পরিবর্তন</strong><small id="logoName">PNG স্বচ্ছ ব্যাকগ্রাউন্ড ভালো</small><input id="logoInput" type="file" accept="image/png,image/webp,image/jpeg"></label>
-   </div>
-   <div class="preview" id="preview">
-    <div class="empty" id="empty">প্রথমে একটি ভিডিও আপলোড করো</div>
-    <video id="video" controls playsinline></video>
-    <img id="overlay" class="overlay" alt="Brand logo">
-   </div>
-   <p class="hint">লোগোটি প্রিভিউয়ের ওপর আঙুল বা মাউস দিয়ে টেনে পছন্দমতো জায়গায় রাখো।</p>
-  </section>
-  <aside class="panel">
-   <h3>লোগো সেটিংস</h3>
-   <div class="controls">
-    <div class="control"><label for="size">লোগোর সাইজ <output id="sizeOut">14%</output></label><input id="size" type="range" min="4" max="40" value="14"></div>
-    <div class="control"><label for="opacity">স্বচ্ছতা <output id="opacityOut">100%</output></label><input id="opacity" type="range" min="15" max="100" value="100"></div>
-    <div class="control"><label for="position">দ্রুত অবস্থান</label><select id="position"><option value="tr">ডান উপরে</option><option value="br">ডান নিচে</option><option value="tl">বাম উপরে</option><option value="bl">বাম নিচে</option><option value="center">মাঝখানে</option></select></div>
-   </div>
-   <div class="actions">
-    <button class="btn secondary" id="reset">অবস্থান রিসেট</button>
-    <button class="btn primary" id="render" disabled>✦ ভিডিও তৈরি ও ডাউনলোড</button>
-   </div>
-   <div class="status" id="status">ভিডিও ও লোগো আপলোড করলে শুরু করতে পারবে।</div>
-   <div class="progress" id="progress"><div class="bar" id="bar"></div></div>
-   <div class="note"><b>লোগো সংরক্ষণ:</b> আপলোড করা লোগো এই ব্রাউজারের ডিভাইসেই সংরক্ষিত থাকবে। একই ডিভাইস ও ব্রাউজারে পরেরবার আবার ব্যবহার করা যাবে।</div>
-  </aside>
- </div>
- <div class="note">প্রসেসিং ব্রাউজারেই হয়। প্রথমবার ভিডিও তৈরির সময় FFmpeg ইঞ্জিন ডাউনলোড হতে পারে। বড় ভিডিওতে সময় ও মেমোরি বেশি লাগতে পারে।</div>
+
+<section class="intro">
+<h2>তোমার ভিডিও, তোমার ব্র্যান্ড</h2>
+<p>ভিডিও আপলোড করো, লোগো যেখানে ইচ্ছা বসাও, তারপর ব্র্যান্ডেড ভিডিও তৈরি করো।</p>
+</section>
+
+<div class="layout">
+
+<section class="panel">
+<h3>ভিডিও প্রিভিউ</h3>
+
+<div class="uploads">
+
+<label class="upload">
+<span>🎬</span>
+<strong>ভিডিও আপলোড</strong>
+<small id="videoName">MP4 / MOV / WebM</small>
+<input id="videoInput" type="file" accept="video/*">
+</label>
+
+<label class="upload">
+<span>🖼️</span>
+<strong>লোগো আপলোড / পরিবর্তন</strong>
+<small id="logoName">PNG স্বচ্ছ ব্যাকগ্রাউন্ড ভালো</small>
+<input id="logoInput" type="file" accept="image/png,image/webp,image/jpeg">
+</label>
+
+</div>
+
+<div class="preview" id="preview">
+<div class="empty" id="empty">প্রথমে একটি ভিডিও আপলোড করো</div>
+<video id="video" controls playsinline></video>
+<img id="overlay" class="overlay" alt="Brand logo">
+</div>
+
+<p class="hint">লোগোটি প্রিভিউয়ের ওপর আঙুল বা মাউস দিয়ে টেনে পছন্দমতো জায়গায় রাখো।</p>
+</section>
+
+<aside class="panel">
+
+<h3>লোগো সেটিংস</h3>
+
+<div class="controls">
+
+<div class="control">
+<label for="size">
+লোগোর সাইজ
+<output id="sizeOut">14%</output>
+</label>
+<input id="size" type="range" min="4" max="40" value="14">
+</div>
+
+<div class="control">
+<label for="opacity">
+স্বচ্ছতা
+<output id="opacityOut">100%</output>
+</label>
+<input id="opacity" type="range" min="15" max="100" value="100">
+</div>
+
+<div class="control">
+<label for="position">দ্রুত অবস্থান</label>
+<select id="position">
+<option value="tr">ডান উপরে</option>
+<option value="br">ডান নিচে</option>
+<option value="tl">বাম উপরে</option>
+<option value="bl">বাম নিচে</option>
+<option value="center">মাঝখানে</option>
+</select>
+</div>
+
+</div>
+
+<div class="actions">
+<button class="btn secondary" id="reset">অবস্থান রিসেট</button>
+<button class="btn primary" id="render" disabled>✦ ভিডিও তৈরি ও ডাউনলোড</button>
+</div>
+
+<div class="status" id="status">
+ভিডিও ও লোগো আপলোড করলে শুরু করতে পারবে।
+</div>
+
+<div class="progress" id="progress">
+<div class="bar" id="bar"></div>
+</div>
+
+<div class="note">
+<b>লোগো সংরক্ষণ:</b>
+আপলোড করা লোগো এই ব্রাউজারের ডিভাইসেই সংরক্ষিত থাকবে।
+একই ডিভাইস ও ব্রাউজারে আবার ব্যবহার করা যাবে।
+</div>
+
+</aside>
+</div>
+
+<div class="note">
+প্রসেসিং ব্রাউজারেই হয়। প্রথমবার ভিডিও তৈরির সময় FFmpeg ইঞ্জিন ডাউনলোড হতে পারে। বড় ভিডিওতে সময় ও মেমোরি বেশি লাগতে পারে।
+</div>
+
 </main>
+
 <footer>BrandMark Studio · Your content stays in your browser during processing</footer>
+
 <script type="module">
-const $=id=>document.getElementById(id);
-const video=$('video'), overlay=$('overlay'), preview=$('preview');
-let videoFile=null, logoFile=null, videoUrl=null, logoUrl=null, dragging=false, dragOffset={x:0,y:0};
-let x=.75,y=.08,w=.14;
-const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
+
+const $ = id => document.getElementById(id);
+
+const video = $('video');
+const overlay = $('overlay');
+const preview = $('preview');
+
+let videoFile = null;
+let logoFile = null;
+let videoUrl = null;
+let logoUrl = null;
+let dragging = false;
+let dragOffset = {x:0,y:0};
+
+let x = .75;
+let y = .08;
+let w = .14;
+
+let ffmpegInstance = null;
+
+const clamp = (v,min,max) => Math.min(max,Math.max(min,v));
+
 function updateOverlay(){
- overlay.style.left=(x*100)+'%'; overlay.style.top=(y*100)+'%';
- overlay.style.width=(w*100)+'%'; overlay.style.opacity=Number($('opacity').value)/100;
- $('sizeOut').textContent=$('size').value+'%'; $('opacityOut').textContent=$('opacity').value+'%';
+overlay.style.left = (x*100)+'%';
+overlay.style.top = (y*100)+'%';
+overlay.style.width = (w*100)+'%';
+overlay.style.opacity = Number($('opacity').value)/100;
+
+$('sizeOut').textContent = $('size').value+'%';
+$('opacityOut').textContent = $('opacity').value+'%';
 }
-function ready(){ $('render').disabled=!(videoFile&&logoFile); }
+
+function ready(){
+$('render').disabled = !(videoFile && logoFile);
+}
+
 $('videoInput').addEventListener('change',e=>{
- const f=e.target.files[0]; if(!f)return;
- if(videoUrl)URL.revokeObjectURL(videoUrl);
- videoFile=f;videoUrl=URL.createObjectURL(f);video.src=videoUrl;video.load();
- $('empty').style.display='none';$('videoName').textContent=f.name;ready();
- $('status').textContent='ভিডিও প্রস্তুত। এবার লোগো বসিয়ে নাও।';
+const f = e.target.files[0];
+if(!f)return;
+
+if(videoUrl)URL.revokeObjectURL(videoUrl);
+
+videoFile = f;
+videoUrl = URL.createObjectURL(f);
+
+video.src = videoUrl;
+video.load();
+
+$('empty').style.display = 'none';
+$('videoName').textContent = f.name;
+
+ready();
+$('status').textContent = 'ভিডিও প্রস্তুত। এবার লোগো বসিয়ে নাও।';
 });
+
 async function storeLogo(blob){
- return new Promise((resolve,reject)=>{
-  const req=indexedDB.open('BrandMarkStudio',1);
-  req.onupgradeneeded=()=>req.result.createObjectStore('assets');
-  req.onsuccess=()=>{const db=req.result,tx=db.transaction('assets','readwrite');tx.objectStore('assets').put(blob,'logo');tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>reject(tx.error)};
-  req.onerror=()=>reject(req.error);
- });
+return new Promise((resolve,reject)=>{
+const req = indexedDB.open('BrandMarkStudio',1);
+
+req.onupgradeneeded = ()=>{
+if(!req.result.objectStoreNames.contains('assets')){
+req.result.createObjectStore('assets');
 }
+};
+
+req.onsuccess = ()=>{
+const db = req.result;
+const tx = db.transaction('assets','readwrite');
+
+tx.objectStore('assets').put(blob,'logo');
+
+tx.oncomplete = ()=>{
+db.close();
+resolve();
+};
+
+tx.onerror = ()=>{
+db.close();
+reject(tx.error);
+};
+};
+
+req.onerror = ()=>reject(req.error);
+});
+}
+
 async function loadLogo(){
- return new Promise(resolve=>{
-  const req=indexedDB.open('BrandMarkStudio',1);
-  req.onupgradeneeded=()=>req.result.createObjectStore('assets');
-  req.onsuccess=()=>{const db=req.result,tx=db.transaction('assets','readonly'),r=tx.objectStore('assets').get('logo');r.onsuccess=()=>{resolve(r.result||null);db.close()};r.onerror=()=>resolve(null)};
-  req.onerror=()=>resolve(null);
- });
+return new Promise(resolve=>{
+const req = indexedDB.open('BrandMarkStudio',1);
+
+req.onupgradeneeded = ()=>{
+if(!req.result.objectStoreNames.contains('assets')){
+req.result.createObjectStore('assets');
 }
+};
+
+req.onsuccess = ()=>{
+const db = req.result;
+const tx = db.transaction('assets','readonly');
+const r = tx.objectStore('assets').get('logo');
+
+r.onsuccess = ()=>{
+resolve(r.result || null);
+db.close();
+};
+
+r.onerror = ()=>{
+db.close();
+resolve(null);
+};
+};
+
+req.onerror = ()=>resolve(null);
+});
+}
+
 function useLogo(blob,name='সংরক্ষিত লোগো'){
- if(logoUrl)URL.revokeObjectURL(logoUrl);
- logoFile=blob;logoUrl=URL.createObjectURL(blob);overlay.src=logoUrl;overlay.style.display='block';
- $('logoName').textContent=name;ready();updateOverlay();
+if(logoUrl)URL.revokeObjectURL(logoUrl);
+
+logoFile = blob;
+logoUrl = URL.createObjectURL(blob);
+
+overlay.src = logoUrl;
+overlay.style.display = 'block';
+
+$('logoName').textContent = name;
+
+ready();
+updateOverlay();
 }
+
 $('logoInput').addEventListener('change',async e=>{
- const f=e.target.files[0];if(!f)return;
- if(!f.type.startsWith('image/'))return;
- await storeLogo(f);useLogo(f,f.name);$('status').textContent='লোগো এই ব্রাউজারে সংরক্ষণ করা হয়েছে।';
+const f = e.target.files[0];
+if(!f)return;
+
+if(!f.type.startsWith('image/'))return;
+
+try{
+await storeLogo(f);
+useLogo(f,f.name);
+$('status').textContent = 'লোগো এই ব্রাউজারে সংরক্ষণ করা হয়েছে।';
+}catch(err){
+$('status').textContent = 'লোগো সংরক্ষণ করা যায়নি।';
+}
 });
-loadLogo().then(blob=>{if(blob)useLogo(blob);});
-$('size').addEventListener('input',()=>{w=Number($('size').value)/100;updateOverlay()});
+
+loadLogo().then(blob=>{
+if(blob)useLogo(blob);
+});
+
+$('size').addEventListener('input',()=>{
+w = Number($('size').value)/100;
+updateOverlay();
+});
+
 $('opacity').addEventListener('input',updateOverlay);
+
 $('position').addEventListener('change',()=>{
- const p=$('position').value,margin=.025;
- if(p==='tr'){x=1-w-margin;y=margin}
- if(p==='br'){x=1-w-margin;y=1-(w*.65)-margin}
- if(p==='tl'){x=margin;y=margin}
- if(p==='bl'){x=margin;y=1-(w*.65)-margin}
- if(p==='center'){x=(1-w)/2;y=.42}
- updateOverlay();
+const p = $('position').value;
+const margin = .025;
+
+if(p==='tr'){x=1-w-margin;y=margin;}
+if(p==='br'){x=1-w-margin;y=1-(w*.65)-margin;}
+if(p==='tl'){x=margin;y=margin;}
+if(p==='bl'){x=margin;y=1-(w*.65)-margin;}
+if(p==='center'){x=(1-w)/2;y=.42;}
+
+updateOverlay();
 });
-$('reset').onclick=()=>{$('position').value='tr';$('position').dispatchEvent(new Event('change'));};
-function pointerDown(e){if(!logoFile)return;dragging=true;const r=preview.getBoundingClientRect();dragOffset.x=e.clientX-r.left-x*r.width;dragOffset.y=e.clientY-r.top-y*r.height;overlay.setPointerCapture?.(e.pointerId);e.preventDefault()}
-function pointerMove(e){if(!dragging)return;const r=preview.getBoundingClientRect();x=clamp((e.clientX-r.left-dragOffset.x)/r.width,0,1-w);y=clamp((e.clientY-r.top-dragOffset.y)/r.height,0,1-w*.65);updateOverlay()}
-overlay.addEventListener('pointerdown',pointerDown);window.addEventListener('pointermove',pointerMove);window.addEventListener('pointerup',()=>dragging=false);
-function setStatus(s){$('status').textContent=s}
-function progress(p){$('progress').style.display='block';$('bar').style.width=p+'%'}
+
+$('reset').onclick = ()=>{
+$('position').value='tr';
+$('position').dispatchEvent(new Event('change'));
+};
+
+function pointerDown(e){
+if(!logoFile)return;
+
+dragging=true;
+
+const r=preview.getBoundingClientRect();
+
+dragOffset.x=e.clientX-r.left-x*r.width;
+dragOffset.y=e.clientY-r.top-y*r.height;
+
+overlay.setPointerCapture?.(e.pointerId);
+e.preventDefault();
+}
+
+function pointerMove(e){
+if(!dragging)return;
+
+const r=preview.getBoundingClientRect();
+
+x=clamp((e.clientX-r.left-dragOffset.x)/r.width,0,1-w);
+y=clamp((e.clientY-r.top-dragOffset.y)/r.height,0,1-w*.65);
+
+updateOverlay();
+}
+
+overlay.addEventListener('pointerdown',pointerDown);
+window.addEventListener('pointermove',pointerMove);
+window.addEventListener('pointerup',()=>dragging=false);
+
+function setStatus(s){
+$('status').textContent=s;
+}
+
+function progress(p){
+$('progress').style.display='block';
+$('bar').style.width=p+'%';
+}
+
+async function getFFmpeg(){
+
+if(ffmpegInstance)return ffmpegInstance;
+
+setStatus('ভিডিও ইঞ্জিন ডাউনলোড হচ্ছে...');
+
+const {FFmpeg} = await import(
+'https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist/esm/index.js'
+);
+
+const {toBlobURL} = await import(
+'https://cdn.jsdelivr.net/npm/@ffmpeg/util@0.12.2/dist/esm/index.js'
+);
+
+const ffmpeg = new FFmpeg();
+
+ffmpeg.on('progress',({progress:p})=>{
+progress(Math.max(3,Math.min(98,Math.round(p*100))));
+});
+
+ffmpeg.on('log',({message})=>{
+if(message.includes('frame=') || message.includes('size=')){
+setStatus('ভিডিও তৈরি হচ্ছে...');
+}
+});
+
+const core = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/umd';
+
+const workerURL = await toBlobURL(
+'https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist/esm/worker.js',
+'text/javascript'
+);
+
+const coreURL = await toBlobURL(
+core+'/ffmpeg-core.js',
+'text/javascript'
+);
+
+const wasmURL = await toBlobURL(
+core+'/ffmpeg-core.wasm',
+'application/wasm'
+);
+
+// গুরুত্বপূর্ণ সংশোধন:
+// FFmpeg-এর class worker নিজের ওয়েবসাইট থেকে লোড হবে।
+const classWorkerURL = new URL(
+'./worker.js',
+window.location.href
+).href;
+
+await ffmpeg.load({
+coreURL,
+wasmURL,
+workerURL,
+classWorkerURL
+});
+
+ffmpegInstance = ffmpeg;
+
+return ffmpeg;
+}
+
 $('render').addEventListener('click',async()=>{
- if(!videoFile||!logoFile)return;
- const btn=$('render');btn.disabled=true;progress(2);setStatus('ভিডিও প্রসেসিং ইঞ্জিন প্রস্তুত হচ্ছে…');
- try{
-  const {FFmpeg}=await import('https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist/esm/index.js');
-  const {toBlobURL}=await import('https://cdn.jsdelivr.net/npm/@ffmpeg/util@0.12.2/dist/esm/index.js');
-  const ffmpeg=new FFmpeg();
-  ffmpeg.on('progress',({progress:p})=>progress(Math.max(3,Math.min(98,Math.round(p*100)))));
-  ffmpeg.on('log',({message})=>{if(message.includes('frame=')||message.includes('size='))setStatus('ভিডিও তৈরি হচ্ছে…')});
-  const core='https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/umd';
-  const workerURL=await toBlobURL('https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist/esm/worker.js','text/javascript');
-  await ffmpeg.load({coreURL:await toBlobURL(core+'/ffmpeg-core.js','text/javascript'),wasmURL:await toBlobURL(core+'/ffmpeg-core.wasm','application/wasm'),workerURL});
-  setStatus('ভিডিও ও লোগো প্রস্তুত হচ্ছে…');
-  const ext=(videoFile.name.split('.').pop()||'mp4').toLowerCase().replace(/[^a-z0-9]/g,'');
-  const input='input.'+ext, out='brandmarked.mp4';
-  await ffmpeg.writeFile(input,new Uint8Array(await videoFile.arrayBuffer()));
-  await ffmpeg.writeFile('logo.png',new Uint8Array(await logoFile.arrayBuffer()));
-  const opacity=(Number($('opacity').value)/100).toFixed(2);
-  const filter=`[1:v][0:v]scale2ref=w=main_w*${w.toFixed(4)}:h=ow/mdar[logo][base];[logo]format=rgba,colorchannelmixer=aa=${opacity}[logo2];[base][logo2]overlay=x=main_w*${x.toFixed(4)}:y=main_h*${y.toFixed(4)}:format=auto`;
-  await ffmpeg.exec(['-i',input,'-i','logo.png','-filter_complex',filter,'-map','0:v:0','-map','0:a?','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out]);
-  const data=await ffmpeg.readFile(out);
-  const blob=new Blob([data.buffer],{type:'video/mp4'});
-  const url=URL.createObjectURL(blob),a=document.createElement('a');
-  a.href=url;a.download=(videoFile.name.replace(/\.[^.]+$/,'')||'video')+'_branded.mp4';
-  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
-  progress(100);setStatus('সম্পন্ন! ব্র্যান্ডিং করা ভিডিও ডাউনলোড শুরু হয়েছে।');
-  await ffmpeg.terminate();
- }catch(err){
-  console.error(err);setStatus('প্রসেসিং হয়নি। ইন্টারনেট সংযোগ পরীক্ষা করো এবং ছোট MP4 ভিডিও দিয়ে আবার চেষ্টা করো। বিস্তারিত: '+(err?.message||err));
- }finally{btn.disabled=false;}
+
+if(!videoFile || !logoFile)return;
+
+const btn=$('render');
+
+btn.disabled=true;
+progress(2);
+
+let ffmpeg;
+
+try{
+
+ffmpeg = await getFFmpeg();
+
+setStatus('ভিডিও ও লোগো প্রস্তুত হচ্ছে...');
+
+const ext=(videoFile.name.split('.').pop()||'mp4')
+.toLowerCase().replace(/[^a-z0-9]/g,'');
+
+const input='input.'+ext;
+const out='brandmarked.mp4';
+
+await ffmpeg.writeFile(
+input,
+new Uint8Array(await videoFile.arrayBuffer())
+);
+
+await ffmpeg.writeFile(
+'logo.png',
+new Uint8Array(await logoFile.arrayBuffer())
+);
+
+const opacity=(Number($('opacity').value)/100).toFixed(2);
+
+const filter =
+`[1:v][0:v]scale2ref=w=main_w*${w.toFixed(4)}:h=ow/mdar[logo][base];[logo]format=rgba,colorchannelmixer=aa=${opacity}[logo2];[base][logo2]overlay=x=main_w*${x.toFixed(4)}:y=main_h*${y.toFixed(4)}:format=auto`;
+
+setStatus('ভিডিও প্রসেসিং চলছে...');
+
+await ffmpeg.exec([
+'-i',input,
+'-i','logo.png',
+'-filter_complex',filter,
+'-map','0:v:0',
+'-map','0:a?',
+'-c:v','libx264',
+'-preset','veryfast',
+'-crf','20',
+'-pix_fmt','yuv420p',
+'-c:a','aac',
+'-b:a','192k',
+'-movflags','+faststart',
+out
+]);
+
+setStatus('ভিডিও ডাউনলোড প্রস্তুত হচ্ছে...');
+
+const data=await ffmpeg.readFile(out);
+
+const blob=new Blob([data],{type:'video/mp4'});
+
+const url=URL.createObjectURL(blob);
+
+const a=document.createElement('a');
+
+a.href=url;
+a.download=(videoFile.name.replace(/\.[^.]+$/,'')||'video')+'_branded.mp4';
+
+document.body.appendChild(a);
+a.click();
+a.remove();
+
+setTimeout(()=>URL.revokeObjectURL(url),60000);
+
+progress(100);
+
+setStatus('সম্পন্ন! ব্র্যান্ডিং করা ভিডিও ডাউনলোড শুরু হয়েছে।');
+
+}catch(err){
+
+console.error(err);
+
+setStatus(
+'প্রসেসিং হয়নি। বিস্তারিত: '+(err?.message||err)
+);
+
+}finally{
+
+btn.disabled=false;
+
+}
+
 });
+
 </script>
+
 </body>
 </html>
